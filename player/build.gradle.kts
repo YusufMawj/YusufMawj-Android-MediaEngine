@@ -27,6 +27,10 @@ dependencies {
     api(project(":extractors"))
     api("androidx.media3:media3-exoplayer:1.3.1")
     api("androidx.media3:media3-common:1.3.1")
+    constraints {
+        // GHSA-xxph-c9ww-hj94: Guava 32.1.3-android (pulled by Media3) is vulnerable, fixed in 33.7.2-android.
+        api("com.google.guava:guava:33.7.2-android") { because("GHSA-xxph-c9ww-hj94") }
+    }
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1")
     testImplementation("junit:junit:4.13.2")
 }
