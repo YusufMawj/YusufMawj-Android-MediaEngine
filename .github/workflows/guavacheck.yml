@@ -25,6 +25,7 @@ jobs:
           cd app-src
           for v in fullReleaseRuntimeClasspath fdroidReleaseRuntimeClasspath; do
             gradle :app:dependencies --configuration $v --no-daemon -q > /tmp/d-$v.txt 2>&1 || true
-            r=$(grep -E "guava:guava" /tmp/d-$v.txt | sort -u | tr '\n' ';' | tr -d '|+\\- ')
+            r=$(grep -E "guava:guava" /tmp/d-$v.txt | sort -u | tr '\n' ';' | tr -s ' |+\\' ' ' || true)
+            [ -z "$r" ] && r="NOMATCH: $(head -c 400 /tmp/d-$v.txt | tr '\n' ' ')"
             echo "::notice title=GUAVA-$v::$r"
           done
