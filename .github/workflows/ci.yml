@@ -20,7 +20,7 @@ jobs:
         with:
           gradle-version: 8.7
       - name: Unit tests (all modules)
-        run: gradle testDebugUnitTest :core:test :extractors:test --stacktrace --no-daemon 2>&1 | tee test.log; test ${PIPESTATUS[0]} -eq 0
+        run: gradle testDebugUnitTest :core:test :extractors:test :network:test --stacktrace --no-daemon 2>&1 | tee test.log; test ${PIPESTATUS[0]} -eq 0
       - name: Lint (library release)
         run: gradle :player:lintRelease :background:lintRelease :integration:lintRelease --no-daemon || true
       - name: Build AARs and sample APK
