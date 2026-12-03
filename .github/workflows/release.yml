@@ -1,0 +1,49 @@
+name: Release
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+permissions:
+  contents: write
+  packages: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: 8.7
+      - name: Version from tag
+        run: |
+          V="${GITHUB_REF_NAME#v}"
+          if [ "$GITHUB_REF_TYPE" != "tag" ]; then V="$(cat VERSION)-SNAPSHOT"; fi
+          echo "VERSION=$V" >> $GITHUB_ENV
+      - name: Tests must pass before anything is published
+        run: gradle testDebugUnitTest :core:test :extractors:test --no-daemon
+      - name: Build AARs and publish to a local Maven repo
+        run: |
+          gradle -Pybme.version=$VERSION :player:assembleRelease :background:assembleRelease :integration:assembleRelease \
+            publishAllPublicationsToStagingRepository --no-daemon
+      - name: Publish to GitHub Packages
+        if: github.ref_type == 'tag'
+        env:
+          GITHUB_ACTOR: ${{ github.actor }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gradle -Pybme.version=$VERSION publishAllPublicationsToGitHubPackagesRepository --no-daemon
+      - name: Package release files
+        run: |
+          mkdir -p dist
+          cp */build/outputs/aar/*-release.aar dist/ || true
+          (cd build/staging-repo && zip -qr ../../dist/ybme-maven-repo-$VERSION.zip .)
+          ls -la dist
+      - name: GitHub release
+        if: github.ref_type == 'tag'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" dist/* --title "YBME $VERSION" --notes-file CHANGELOG.md
