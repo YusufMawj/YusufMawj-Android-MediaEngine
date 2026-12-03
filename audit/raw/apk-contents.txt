@@ -1,0 +1,152 @@
+## app-src/app/build/outputs/apk/fdroid/release/app-fdroid-release-unsigned.apk 9064054 bytes
+native libs:
+  lib/arm64-v8a/libmp3lame-lib.so 227072
+  lib/armeabi-v7a/libmp3lame-lib.so 165332
+  lib/armeabi/libmp3lame-lib.so 202192
+  lib/mips/libmp3lame-lib.so 280080
+  lib/mips64/libmp3lame-lib.so 273344
+  lib/x86/libmp3lame-lib.so 243096
+  lib/x86_64/libmp3lame-lib.so 247824
+dex files:
+  classes.dex 8185320
+  classes2.dex 3124
+  classes3.dex 454980
+  classes4.dex 7336676
+resources/assets top-level counts:
+  res: 599
+  META-INF: 40
+  google: 11
+  lib: 7
+  kotlin: 7
+  org: 4
+  assets: 3
+  okhttp3: 2
+  classes.dex: 1
+  classes2.dex: 1
+  classes3.dex: 1
+  classes4.dex: 1
+  DebugProbesKt.bin: 1
+  core: 1
+  AndroidManifest.xml: 1
+  resources.arsc: 1
+META-INF license/notice files:
+  META-INF/androidx.activity_activity.version
+  META-INF/androidx.annotation_annotation-experimental.version
+  META-INF/androidx.appcompat_appcompat-resources.version
+  META-INF/androidx.appcompat_appcompat.version
+  META-INF/androidx.arch.core_core-runtime.version
+  META-INF/androidx.core_core-ktx.version
+  META-INF/androidx.core_core.version
+  META-INF/androidx.cursoradapter_cursoradapter.version
+  META-INF/androidx.customview_customview-poolingcontainer.version
+  META-INF/androidx.customview_customview.version
+  META-INF/androidx.drawerlayout_drawerlayout.version
+  META-INF/androidx.emoji2_emoji2-views-helper.version
+  META-INF/androidx.emoji2_emoji2.version
+  META-INF/androidx.exifinterface_exifinterface.version
+  META-INF/androidx.fragment_fragment.version
+  META-INF/androidx.interpolator_interpolator.version
+  META-INF/androidx.lifecycle_lifecycle-livedata-core.version
+  META-INF/androidx.lifecycle_lifecycle-livedata.version
+  META-INF/androidx.lifecycle_lifecycle-process.version
+  META-INF/androidx.lifecycle_lifecycle-runtime.version
+  META-INF/androidx.lifecycle_lifecycle-viewmodel-savedstate.version
+  META-INF/androidx.lifecycle_lifecycle-viewmodel.version
+  META-INF/androidx.loader_loader.version
+  META-INF/androidx.media_media.version
+  META-INF/androidx.recyclerview_recyclerview.version
+  META-INF/androidx.savedstate_savedstate.version
+  META-INF/androidx.startup_startup-runtime.version
+  META-INF/androidx.tracing_tracing.version
+  META-INF/androidx.vectordrawable_vectordrawable-animated.version
+  META-INF/androidx.vectordrawable_vectordrawable.version
+  META-INF/androidx.versionedparcelable_versionedparcelable.version
+  META-INF/androidx.viewpager_viewpager.version
+  META-INF/jsoup/LICENSE
+  META-INF/kotlinx_coroutines_android.version
+  META-INF/kotlinx_coroutines_core.version
+## app-src/app/build/outputs/apk/full/release/app-full-release-unsigned.apk 10942500 bytes
+native libs:
+  lib/arm64-v8a/libmp3lame-lib.so 227072
+  lib/armeabi-v7a/libmp3lame-lib.so 165332
+  lib/armeabi/libmp3lame-lib.so 202192
+  lib/mips/libmp3lame-lib.so 280080
+  lib/mips64/libmp3lame-lib.so 273344
+  lib/x86/libmp3lame-lib.so 243096
+  lib/x86_64/libmp3lame-lib.so 247824
+dex files:
+  classes.dex 8391540
+  classes2.dex 3684
+  classes3.dex 454980
+  classes4.dex 9063936
+resources/assets top-level counts:
+  res: 1438
+  META-INF: 46
+  google: 11
+  lib: 7
+  kotlin: 7
+  org: 4
+  assets: 3
+  okhttp3: 2
+  classes.dex: 1
+  classes2.dex: 1
+  classes3.dex: 1
+  classes4.dex: 1
+  DebugProbesKt.bin: 1
+  core: 1
+  firebase-encoders-json.properties: 1
+  firebase-encoders-proto.properties: 1
+  firebase-encoders.properties: 1
+  play-services-base.properties: 1
+  play-services-basement.properties: 1
+  play-services-cast-framework.properties: 1
+  play-services-cast.properties: 1
+  play-services-flags.properties: 1
+  play-services-tasks.properties: 1
+  transport-api.properties: 1
+  transport-backend-cct.properties: 1
+  transport-runtime.properties: 1
+  AndroidManifest.xml: 1
+  resources.arsc: 1
+META-INF license/notice files:
+  META-INF/androidx.activity_activity.version
+  META-INF/androidx.annotation_annotation-experimental.version
+  META-INF/androidx.appcompat_appcompat-resources.version
+  META-INF/androidx.appcompat_appcompat.version
+  META-INF/androidx.arch.core_core-runtime.version
+  META-INF/androidx.core_core-ktx.version
+  META-INF/androidx.core_core.version
+  META-INF/androidx.cursoradapter_cursoradapter.version
+  META-INF/androidx.customview_customview-poolingcontainer.version
+  META-INF/androidx.customview_customview.version
+  META-INF/androidx.documentfile_documentfile.version
+  META-INF/androidx.drawerlayout_drawerlayout.version
+  META-INF/androidx.emoji2_emoji2-views-helper.version
+  META-INF/androidx.emoji2_emoji2.version
+  META-INF/androidx.exifinterface_exifinterface.version
+  META-INF/androidx.fragment_fragment.version
+  META-INF/androidx.interpolator_interpolator.version
+  META-INF/androidx.legacy_legacy-support-core-utils.version
+  META-INF/androidx.lifecycle_lifecycle-livedata-core.version
+  META-INF/androidx.lifecycle_lifecycle-livedata.version
+  META-INF/androidx.lifecycle_lifecycle-process.version
+  META-INF/androidx.lifecycle_lifecycle-runtime.version
+  META-INF/androidx.lifecycle_lifecycle-viewmodel-savedstate.version
+  META-INF/androidx.lifecycle_lifecycle-viewmodel.version
+  META-INF/androidx.loader_loader.version
+  META-INF/androidx.localbroadcastmanager_localbroadcastmanager.version
+  META-INF/androidx.media_media.version
+  META-INF/androidx.mediarouter_mediarouter.version
+  META-INF/androidx.palette_palette.version
+  META-INF/androidx.print_print.version
+  META-INF/androidx.recyclerview_recyclerview.version
+  META-INF/androidx.savedstate_savedstate.version
+  META-INF/androidx.startup_startup-runtime.version
+  META-INF/androidx.tracing_tracing.version
+  META-INF/androidx.vectordrawable_vectordrawable-animated.version
+  META-INF/androidx.vectordrawable_vectordrawable.version
+  META-INF/androidx.versionedparcelable_versionedparcelable.version
+  META-INF/androidx.viewpager_viewpager.version
+  META-INF/jsoup/LICENSE
+  META-INF/kotlinx_coroutines_android.version
+  META-INF/kotlinx_coroutines_core.version

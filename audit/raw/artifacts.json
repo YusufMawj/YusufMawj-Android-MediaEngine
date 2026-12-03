@@ -1,0 +1,2367 @@
+{
+ "osv_queried": true,
+ "artifacts": [
+  {
+   "id": "androidx.activity:activity",
+   "version": "1.6.0",
+   "versions_seen": [
+    "1.6.0"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/activity/activity/1.6.0/activity-1.6.0.pom",
+   "name": "Activity",
+   "description": "Provides the base Activity subclass and the relevant hooks to build a composable structure on top.",
+   "url": "https://developer.android.com/jetpack/androidx/releases/activity#1.6.0",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://cs.android.com/androidx/platform/frameworks/support",
+   "osv": []
+  },
+  {
+   "id": "androidx.annotation:annotation",
+   "version": "1.6.0",
+   "versions_seen": [
+    "1.3.0",
+    "1.6.0"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/annotation/annotation/1.6.0/annotation-1.6.0.pom",
+   "name": "Android Support Library Annotations",
+   "description": "The Support Library is a static library that you can add to your Android application in order to use APIs that are either not available for older platform versions or utility APIs that aren't a part of the framework APIs.",
+   "url": "https://developer.android.com/jetpack/androidx/releases/annotation#1.6.0",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://cs.android.com/androidx/platform/frameworks/support",
+   "osv": []
+  },
+  {
+   "id": "androidx.annotation:annotation-experimental",
+   "version": "1.4.0-rc01",
+   "versions_seen": [
+    "1.3.1",
+    "1.4.0-rc01"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/annotation/annotation-experimental/1.4.0-rc01/annotation-experimental-1.4.0-rc01.pom",
+   "name": "Experimental annotation",
+   "description": "Java annotation for use on unstable Android API surfaces. When used in conjunction with the Experimental annotation lint checks, this annotation provides functional parity with Kotlin's Experimental annotation.",
+   "url": "https://developer.android.com/jetpack/androidx/releases/annotation#1.4.0-rc01",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://cs.android.com/androidx/platform/frameworks/support",
+   "osv": []
+  },
+  {
+   "id": "androidx.annotation:annotation-jvm",
+   "version": "1.6.0",
+   "versions_seen": [
+    "1.6.0"
+   ],
+   "direct": false,
+   "variants": [
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/annotation/annotation-jvm/1.6.0/annotation-jvm-1.6.0.pom",
+   "name": "Android Support Library Annotations",
+   "description": "The Support Library is a static library that you can add to your Android application in order to use APIs that are either not available for older platform versions or utility APIs that aren't a part of the framework APIs.",
+   "url": "https://developer.android.com/jetpack/androidx/releases/annotation#1.6.0",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://cs.android.com/androidx/platform/frameworks/support",
+   "osv": []
+  },
+  {
+   "id": "androidx.appcompat:appcompat",
+   "version": "1.6.1",
+   "versions_seen": [
+    "1.6.1"
+   ],
+   "direct": true,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/appcompat/appcompat/1.6.1/appcompat-1.6.1.pom",
+   "name": "Android AppCompat Library",
+   "description": "The Support Library is a static library that you can add to your Android application in order to use APIs that are either not available for older platform versions or utility APIs that aren't a part of the framework APIs. Compatible on devices running API 14 or later.",
+   "url": "https://developer.android.com/jetpack/androidx/releases/appcompat#1.6.1",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://cs.android.com/androidx/platform/frameworks/support",
+   "osv": []
+  },
+  {
+   "id": "androidx.appcompat:appcompat-resources",
+   "version": "1.6.1",
+   "versions_seen": [
+    "1.6.1"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/appcompat/appcompat-resources/1.6.1/appcompat-resources-1.6.1.pom",
+   "name": "Android Resources Library",
+   "description": "The Resources Library is a static library that you can add to your Android application in order to use resource APIs that backport the latest APIs to older versions of the platform. Compatible on devices running API 14 or later.",
+   "url": "https://developer.android.com/jetpack/androidx/releases/appcompat#1.6.1",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://cs.android.com/androidx/platform/frameworks/support",
+   "osv": []
+  },
+  {
+   "id": "androidx.arch.core:core-common",
+   "version": "2.1.0",
+   "versions_seen": [
+    "2.1.0"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/arch/core/core-common/2.1.0/core-common-2.1.0.pom",
+   "name": "Android Arch-Common",
+   "description": "Android Arch-Common",
+   "url": "https://developer.android.com/topic/libraries/architecture/index.html",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "http://source.android.com",
+   "osv": []
+  },
+  {
+   "id": "androidx.arch.core:core-runtime",
+   "version": "2.1.0",
+   "versions_seen": [
+    "2.1.0"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/arch/core/core-runtime/2.1.0/core-runtime-2.1.0.pom",
+   "name": "Android Arch-Runtime",
+   "description": "Android Arch-Runtime",
+   "url": "https://developer.android.com/topic/libraries/architecture/index.html",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "http://source.android.com",
+   "osv": []
+  },
+  {
+   "id": "androidx.collection:collection",
+   "version": "1.2.0",
+   "versions_seen": [
+    "1.2.0"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/collection/collection/1.2.0/collection-1.2.0.pom",
+   "name": "Android Support Library collections",
+   "description": "Standalone efficient collections.",
+   "url": "https://developer.android.com/jetpack/androidx/releases/collection#1.2.0",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://cs.android.com/androidx/platform/frameworks/support",
+   "osv": []
+  },
+  {
+   "id": "androidx.concurrent:concurrent-futures",
+   "version": "1.1.0",
+   "versions_seen": [
+    "1.0.0",
+    "1.1.0"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/concurrent/concurrent-futures/1.1.0/concurrent-futures-1.1.0.pom",
+   "name": "AndroidX Futures",
+   "description": "Androidx implementation of Guava's ListenableFuture",
+   "url": "https://developer.android.com/topic/libraries/architecture/index.html",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "http://source.android.com",
+   "osv": []
+  },
+  {
+   "id": "androidx.core:core",
+   "version": "1.9.0",
+   "versions_seen": [
+    "1.10.1",
+    "1.9.0"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/core/core/1.9.0/core-1.9.0.pom",
+   "name": "Android Support Library compat",
+   "description": "The Support Library is a static library that you can add to your Android application in order to use APIs that are either not available for older platform versions or utility APIs that aren't a part of the framework APIs. Compatible on devices running API 14 or later.",
+   "url": "https://developer.android.com/jetpack/androidx/releases/core#1.9.0",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://cs.android.com/androidx/platform/frameworks/support",
+   "osv": []
+  },
+  {
+   "id": "androidx.core:core-ktx",
+   "version": "1.9.0",
+   "versions_seen": [
+    "1.10.1",
+    "1.9.0"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/core/core-ktx/1.9.0/core-ktx-1.9.0.pom",
+   "name": "Core Kotlin Extensions",
+   "description": "Kotlin extensions for 'core' artifact",
+   "url": "https://developer.android.com/jetpack/androidx/releases/core#1.9.0",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://cs.android.com/androidx/platform/frameworks/support",
+   "osv": []
+  },
+  {
+   "id": "androidx.cursoradapter:cursoradapter",
+   "version": "1.0.0",
+   "versions_seen": [
+    "1.0.0"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/cursoradapter/cursoradapter/1.0.0/cursoradapter-1.0.0.pom",
+   "name": "Android Support Library Cursor Adapter",
+   "description": "The Support Library is a static library that you can add to your Android application in order to use APIs that are either not available for older platform versions or utility APIs that aren't a part of the framework APIs. Compatible on devices running API 14 or later.",
+   "url": "http://developer.android.com/tools/extras/support-library.html",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "http://source.android.com",
+   "osv": []
+  },
+  {
+   "id": "androidx.customview:customview",
+   "version": "1.0.0",
+   "versions_seen": [
+    "1.0.0"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/customview/customview/1.0.0/customview-1.0.0.pom",
+   "name": "Android Support Library Custom View",
+   "description": "The Support Library is a static library that you can add to your Android application in order to use APIs that are either not available for older platform versions or utility APIs that aren't a part of the framework APIs. Compatible on devices running API 14 or later.",
+   "url": "http://developer.android.com/tools/extras/support-library.html",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "http://source.android.com",
+   "osv": []
+  },
+  {
+   "id": "androidx.customview:customview-poolingcontainer",
+   "version": "1.0.0",
+   "versions_seen": [
+    "1.0.0"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/customview/customview-poolingcontainer/1.0.0/customview-poolingcontainer-1.0.0.pom",
+   "name": "androidx.customview:poolingcontainer",
+   "description": "Utilities for listening to the lifecycle of containers that manage their child Views' lifecycle, such as RecyclerView",
+   "url": "https://developer.android.com/jetpack/androidx/releases/customview#1.0.0",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://cs.android.com/androidx/platform/frameworks/support",
+   "osv": []
+  },
+  {
+   "id": "androidx.documentfile:documentfile",
+   "version": "1.0.0",
+   "versions_seen": [
+    "1.0.0"
+   ],
+   "direct": false,
+   "variants": [
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/documentfile/documentfile/1.0.0/documentfile-1.0.0.pom",
+   "name": "Android Support Library Document File",
+   "description": "The Support Library is a static library that you can add to your Android application in order to use APIs that are either not available for older platform versions or utility APIs that aren't a part of the framework APIs. Compatible on devices running API 14 or later.",
+   "url": "http://developer.android.com/tools/extras/support-library.html",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "http://source.android.com",
+   "osv": []
+  },
+  {
+   "id": "androidx.drawerlayout:drawerlayout",
+   "version": "1.0.0",
+   "versions_seen": [
+    "1.0.0"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/drawerlayout/drawerlayout/1.0.0/drawerlayout-1.0.0.pom",
+   "name": "Android Support Library Drawer Layout",
+   "description": "The Support Library is a static library that you can add to your Android application in order to use APIs that are either not available for older platform versions or utility APIs that aren't a part of the framework APIs. Compatible on devices running API 14 or later.",
+   "url": "http://developer.android.com/tools/extras/support-library.html",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "http://source.android.com",
+   "osv": []
+  },
+  {
+   "id": "androidx.emoji2:emoji2",
+   "version": "1.2.0",
+   "versions_seen": [
+    "1.2.0"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/emoji2/emoji2/1.2.0/emoji2-1.2.0.pom",
+   "name": "Android Emoji2 Compat",
+   "description": "Core library to enable emoji compatibility in Kitkat and newer devices to avoid the empty emoji characters.",
+   "url": "https://developer.android.com/jetpack/androidx/releases/emoji2#1.2.0",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://cs.android.com/androidx/platform/frameworks/support",
+   "osv": []
+  },
+  {
+   "id": "androidx.emoji2:emoji2-views-helper",
+   "version": "1.2.0",
+   "versions_seen": [
+    "1.2.0"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/emoji2/emoji2-views-helper/1.2.0/emoji2-views-helper-1.2.0.pom",
+   "name": "Android Emoji2 Compat view helpers",
+   "description": "View helpers for Emoji2",
+   "url": "https://developer.android.com/jetpack/androidx/releases/emoji2#1.2.0",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://cs.android.com/androidx/platform/frameworks/support",
+   "osv": []
+  },
+  {
+   "id": "androidx.exifinterface:exifinterface",
+   "version": "1.3.6",
+   "versions_seen": [
+    "1.3.6"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/exifinterface/exifinterface/1.3.6/exifinterface-1.3.6.pom",
+   "name": "Android Support ExifInterface",
+   "description": "Android Support ExifInterface",
+   "url": "https://developer.android.com/jetpack/androidx/releases/exifinterface#1.3.6",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://cs.android.com/androidx/platform/frameworks/support",
+   "osv": []
+  },
+  {
+   "id": "androidx.fragment:fragment",
+   "version": "1.3.6",
+   "versions_seen": [
+    "1.3.6"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/fragment/fragment/1.3.6/fragment-1.3.6.pom",
+   "name": "Android Support Library fragment",
+   "description": "The Support Library is a static library that you can add to your Android application in order to use APIs that are either not available for older platform versions or utility APIs that aren't a part of the framework APIs. Compatible on devices running API 14 or later.",
+   "url": "https://developer.android.com/jetpack/androidx/releases/fragment#1.3.6",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://cs.android.com/androidx/platform/frameworks/support",
+   "osv": []
+  },
+  {
+   "id": "androidx.interpolator:interpolator",
+   "version": "1.0.0",
+   "versions_seen": [
+    "1.0.0"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/interpolator/interpolator/1.0.0/interpolator-1.0.0.pom",
+   "name": "Android Support Library Interpolators",
+   "description": "The Support Library is a static library that you can add to your Android application in order to use APIs that are either not available for older platform versions or utility APIs that aren't a part of the framework APIs. Compatible on devices running API 14 or later.",
+   "url": "http://developer.android.com/tools/extras/support-library.html",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "http://source.android.com",
+   "osv": []
+  },
+  {
+   "id": "androidx.legacy:legacy-support-core-utils",
+   "version": "1.0.0",
+   "versions_seen": [
+    "1.0.0"
+   ],
+   "direct": false,
+   "variants": [
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/legacy/legacy-support-core-utils/1.0.0/legacy-support-core-utils-1.0.0.pom",
+   "name": "Android Support Library core utils",
+   "description": "The Support Library is a static library that you can add to your Android application in order to use APIs that are either not available for older platform versions or utility APIs that aren't a part of the framework APIs. Compatible on devices running API 14 or later.",
+   "url": "http://developer.android.com/tools/extras/support-library.html",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "http://source.android.com",
+   "osv": []
+  },
+  {
+   "id": "androidx.lifecycle:lifecycle-common",
+   "version": "2.5.1",
+   "versions_seen": [
+    "2.5.1"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-common/2.5.1/lifecycle-common-2.5.1.pom",
+   "name": "Android Lifecycle-Common",
+   "description": "Android Lifecycle-Common",
+   "url": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.5.1",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://cs.android.com/androidx/platform/frameworks/support",
+   "osv": []
+  },
+  {
+   "id": "androidx.lifecycle:lifecycle-livedata",
+   "version": "2.0.0",
+   "versions_seen": [
+    "2.0.0"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-livedata/2.0.0/lifecycle-livedata-2.0.0.pom",
+   "name": "Android Lifecycle LiveData",
+   "description": "Android Lifecycle LiveData",
+   "url": "https://developer.android.com/topic/libraries/architecture/index.html",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "http://source.android.com",
+   "osv": []
+  },
+  {
+   "id": "androidx.lifecycle:lifecycle-livedata-core",
+   "version": "2.5.1",
+   "versions_seen": [
+    "2.5.1"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-livedata-core/2.5.1/lifecycle-livedata-core-2.5.1.pom",
+   "name": "Android Lifecycle LiveData Core",
+   "description": "Android Lifecycle LiveData Core",
+   "url": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.5.1",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://cs.android.com/androidx/platform/frameworks/support",
+   "osv": []
+  },
+  {
+   "id": "androidx.lifecycle:lifecycle-process",
+   "version": "2.4.1",
+   "versions_seen": [
+    "2.4.1"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-process/2.4.1/lifecycle-process-2.4.1.pom",
+   "name": "Android Lifecycle Process",
+   "description": "Android Lifecycle Process",
+   "url": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.4.1",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://cs.android.com/androidx/platform/frameworks/support",
+   "osv": []
+  },
+  {
+   "id": "androidx.lifecycle:lifecycle-runtime",
+   "version": "2.5.1",
+   "versions_seen": [
+    "2.5.1"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-runtime/2.5.1/lifecycle-runtime-2.5.1.pom",
+   "name": "Android Lifecycle Runtime",
+   "description": "Android Lifecycle Runtime",
+   "url": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.5.1",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://cs.android.com/androidx/platform/frameworks/support",
+   "osv": []
+  },
+  {
+   "id": "androidx.lifecycle:lifecycle-viewmodel",
+   "version": "2.5.1",
+   "versions_seen": [
+    "2.5.1"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel/2.5.1/lifecycle-viewmodel-2.5.1.pom",
+   "name": "Android Lifecycle ViewModel",
+   "description": "Android Lifecycle ViewModel",
+   "url": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.5.1",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://cs.android.com/androidx/platform/frameworks/support",
+   "osv": []
+  },
+  {
+   "id": "androidx.lifecycle:lifecycle-viewmodel-savedstate",
+   "version": "2.5.1",
+   "versions_seen": [
+    "2.5.1"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel-savedstate/2.5.1/lifecycle-viewmodel-savedstate-2.5.1.pom",
+   "name": "Android Lifecycle ViewModel with SavedState",
+   "description": "Android Lifecycle ViewModel",
+   "url": "https://developer.android.com/jetpack/androidx/releases/lifecycle#2.5.1",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://cs.android.com/androidx/platform/frameworks/support",
+   "osv": []
+  },
+  {
+   "id": "androidx.loader:loader",
+   "version": "1.0.0",
+   "versions_seen": [
+    "1.0.0"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/loader/loader/1.0.0/loader-1.0.0.pom",
+   "name": "Android Support Library loader",
+   "description": "The Support Library is a static library that you can add to your Android application in order to use APIs that are either not available for older platform versions or utility APIs that aren't a part of the framework APIs. Compatible on devices running API 14 or later.",
+   "url": "http://developer.android.com/tools/extras/support-library.html",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "http://source.android.com",
+   "osv": []
+  },
+  {
+   "id": "androidx.localbroadcastmanager:localbroadcastmanager",
+   "version": "1.0.0",
+   "versions_seen": [
+    "1.0.0"
+   ],
+   "direct": false,
+   "variants": [
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/localbroadcastmanager/localbroadcastmanager/1.0.0/localbroadcastmanager-1.0.0.pom",
+   "name": "Android Support Library Local Broadcast Manager",
+   "description": "The Support Library is a static library that you can add to your Android application in order to use APIs that are either not available for older platform versions or utility APIs that aren't a part of the framework APIs. Compatible on devices running API 14 or later.",
+   "url": "http://developer.android.com/tools/extras/support-library.html",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "http://source.android.com",
+   "osv": []
+  },
+  {
+   "id": "androidx.media3:media3-cast",
+   "version": "1.3.1",
+   "versions_seen": [
+    "1.3.1"
+   ],
+   "direct": true,
+   "variants": [
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/media3/media3-cast/1.3.1/media3-cast-1.3.1.pom",
+   "name": "Media3 Cast module",
+   "description": "Media3 Cast module",
+   "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://github.com/androidx/media",
+   "osv": []
+  },
+  {
+   "id": "androidx.media3:media3-common",
+   "version": "1.3.1",
+   "versions_seen": [
+    "1.3.1"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/media3/media3-common/1.3.1/media3-common-1.3.1.pom",
+   "name": "Media3 common module",
+   "description": "Media3 common module",
+   "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://github.com/androidx/media",
+   "osv": []
+  },
+  {
+   "id": "androidx.media3:media3-container",
+   "version": "1.3.1",
+   "versions_seen": [
+    "1.3.1"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/media3/media3-container/1.3.1/media3-container-1.3.1.pom",
+   "name": "Media3 Container module",
+   "description": "Media3 Container module",
+   "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://github.com/androidx/media",
+   "osv": []
+  },
+  {
+   "id": "androidx.media3:media3-database",
+   "version": "1.3.1",
+   "versions_seen": [
+    "1.3.1"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/media3/media3-database/1.3.1/media3-database-1.3.1.pom",
+   "name": "Media3 database module",
+   "description": "Media3 database module",
+   "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://github.com/androidx/media",
+   "osv": []
+  },
+  {
+   "id": "androidx.media3:media3-datasource",
+   "version": "1.3.1",
+   "versions_seen": [
+    "1.3.1"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/media3/media3-datasource/1.3.1/media3-datasource-1.3.1.pom",
+   "name": "Media3 DataSource module",
+   "description": "Media3 DataSource module",
+   "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://github.com/androidx/media",
+   "osv": []
+  },
+  {
+   "id": "androidx.media3:media3-decoder",
+   "version": "1.3.1",
+   "versions_seen": [
+    "1.3.1"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/media3/media3-decoder/1.3.1/media3-decoder-1.3.1.pom",
+   "name": "Media3 decoder module",
+   "description": "Media3 decoder module",
+   "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://github.com/androidx/media",
+   "osv": []
+  },
+  {
+   "id": "androidx.media3:media3-exoplayer",
+   "version": "1.3.1",
+   "versions_seen": [
+    "1.3.1"
+   ],
+   "direct": true,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/media3/media3-exoplayer/1.3.1/media3-exoplayer-1.3.1.pom",
+   "name": "Media3 ExoPlayer module",
+   "description": "Media3 ExoPlayer module",
+   "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://github.com/androidx/media",
+   "osv": []
+  },
+  {
+   "id": "androidx.media3:media3-exoplayer-hls",
+   "version": "1.3.1",
+   "versions_seen": [
+    "1.3.1"
+   ],
+   "direct": true,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/media3/media3-exoplayer-hls/1.3.1/media3-exoplayer-hls-1.3.1.pom",
+   "name": "Media3 ExoPlayer HLS module",
+   "description": "Media3 ExoPlayer HLS module",
+   "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://github.com/androidx/media",
+   "osv": []
+  },
+  {
+   "id": "androidx.media3:media3-extractor",
+   "version": "1.3.1",
+   "versions_seen": [
+    "1.3.1"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/media3/media3-extractor/1.3.1/media3-extractor-1.3.1.pom",
+   "name": "Media3 Extractor module",
+   "description": "Media3 Extractor module",
+   "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://github.com/androidx/media",
+   "osv": []
+  },
+  {
+   "id": "androidx.media3:media3-session",
+   "version": "1.3.1",
+   "versions_seen": [
+    "1.3.1"
+   ],
+   "direct": true,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/media3/media3-session/1.3.1/media3-session-1.3.1.pom",
+   "name": "Media3 Session module",
+   "description": "Media3 Session module",
+   "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://github.com/androidx/media",
+   "osv": []
+  },
+  {
+   "id": "androidx.media3:media3-ui",
+   "version": "1.3.1",
+   "versions_seen": [
+    "1.3.1"
+   ],
+   "direct": true,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/media3/media3-ui/1.3.1/media3-ui-1.3.1.pom",
+   "name": "Media3 UI module",
+   "description": "Media3 UI module",
+   "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://github.com/androidx/media",
+   "osv": []
+  },
+  {
+   "id": "androidx.media:media",
+   "version": "1.7.0",
+   "versions_seen": [
+    "1.7.0"
+   ],
+   "direct": true,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/media/media/1.7.0/media-1.7.0.pom",
+   "name": "Media",
+   "description": "The Support Library is a static library that you can add to your Android application in order to use APIs that are either not available for older platform versions or utility APIs that aren't a part of the framework APIs. Compatible on devices running API 14 or later.",
+   "url": "https://developer.android.com/jetpack/androidx/releases/media#1.7.0",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://cs.android.com/androidx/platform/frameworks/support",
+   "osv": []
+  },
+  {
+   "id": "androidx.mediarouter:mediarouter",
+   "version": "1.7.0",
+   "versions_seen": [
+    "1.7.0"
+   ],
+   "direct": true,
+   "variants": [
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/mediarouter/mediarouter/1.7.0/mediarouter-1.7.0.pom",
+   "name": "MediaRouter",
+   "description": "Android MediaRouter Support Library",
+   "url": "https://developer.android.com/jetpack/androidx/releases/mediarouter#1.7.0",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://cs.android.com/androidx/platform/frameworks/support",
+   "osv": []
+  },
+  {
+   "id": "androidx.palette:palette",
+   "version": "1.0.0",
+   "versions_seen": [
+    "1.0.0"
+   ],
+   "direct": false,
+   "variants": [
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/palette/palette/1.0.0/palette-1.0.0.pom",
+   "name": "Android Support Palette v7",
+   "description": "Android Support Palette v7",
+   "url": "http://developer.android.com/tools/extras/support-library.html",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "http://source.android.com",
+   "osv": []
+  },
+  {
+   "id": "androidx.print:print",
+   "version": "1.0.0",
+   "versions_seen": [
+    "1.0.0"
+   ],
+   "direct": false,
+   "variants": [
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/print/print/1.0.0/print-1.0.0.pom",
+   "name": "Android Support Library Print",
+   "description": "The Support Library is a static library that you can add to your Android application in order to use APIs that are either not available for older platform versions or utility APIs that aren't a part of the framework APIs. Compatible on devices running API 14 or later.",
+   "url": "http://developer.android.com/tools/extras/support-library.html",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "http://source.android.com",
+   "osv": []
+  },
+  {
+   "id": "androidx.recyclerview:recyclerview",
+   "version": "1.3.0",
+   "versions_seen": [
+    "1.3.0"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/recyclerview/recyclerview/1.3.0/recyclerview-1.3.0.pom",
+   "name": "Android Support RecyclerView",
+   "description": "Android Support RecyclerView",
+   "url": "https://developer.android.com/jetpack/androidx/releases/recyclerview#1.3.0",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://cs.android.com/androidx/platform/frameworks/support",
+   "osv": []
+  },
+  {
+   "id": "androidx.resourceinspection:resourceinspection-annotation",
+   "version": "1.0.1",
+   "versions_seen": [
+    "1.0.1"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/resourceinspection/resourceinspection-annotation/1.0.1/resourceinspection-annotation-1.0.1.pom",
+   "name": "Android Resource Inspection - Annotations",
+   "description": "Annotation processors for Android resource and layout inspection",
+   "url": "https://developer.android.com/jetpack/androidx/releases/resourceinspection#1.0.1",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://cs.android.com/androidx/platform/frameworks/support",
+   "osv": []
+  },
+  {
+   "id": "androidx.savedstate:savedstate",
+   "version": "1.2.0",
+   "versions_seen": [
+    "1.2.0"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/savedstate/savedstate/1.2.0/savedstate-1.2.0.pom",
+   "name": "Saved State",
+   "description": "Android Lifecycle Saved State",
+   "url": "https://developer.android.com/jetpack/androidx/releases/savedstate#1.2.0",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://cs.android.com/androidx/platform/frameworks/support",
+   "osv": []
+  },
+  {
+   "id": "androidx.startup:startup-runtime",
+   "version": "1.1.1",
+   "versions_seen": [
+    "1.1.1"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/startup/startup-runtime/1.1.1/startup-runtime-1.1.1.pom",
+   "name": "Android App Startup Runtime",
+   "description": "Android App Startup Runtime",
+   "url": "https://developer.android.com/jetpack/androidx/releases/startup#1.1.1",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://cs.android.com/androidx/platform/frameworks/support",
+   "osv": []
+  },
+  {
+   "id": "androidx.tracing:tracing",
+   "version": "1.0.0",
+   "versions_seen": [
+    "1.0.0"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/tracing/tracing/1.0.0/tracing-1.0.0.pom",
+   "name": "Android Tracing",
+   "description": "Android Tracing",
+   "url": "https://developer.android.com/jetpack/androidx/releases/tracing#1.0.0",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://cs.android.com/androidx/platform/frameworks/support",
+   "osv": []
+  },
+  {
+   "id": "androidx.vectordrawable:vectordrawable",
+   "version": "1.1.0",
+   "versions_seen": [
+    "1.1.0"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/vectordrawable/vectordrawable/1.1.0/vectordrawable-1.1.0.pom",
+   "name": "Android Support VectorDrawable",
+   "description": "Android Support VectorDrawable",
+   "url": "https://developer.android.com/jetpack/androidx",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "http://source.android.com",
+   "osv": []
+  },
+  {
+   "id": "androidx.vectordrawable:vectordrawable-animated",
+   "version": "1.1.0",
+   "versions_seen": [
+    "1.1.0"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/vectordrawable/vectordrawable-animated/1.1.0/vectordrawable-animated-1.1.0.pom",
+   "name": "Android Support AnimatedVectorDrawable",
+   "description": "Android Support AnimatedVectorDrawable",
+   "url": "https://developer.android.com/jetpack/androidx",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "http://source.android.com",
+   "osv": []
+  },
+  {
+   "id": "androidx.versionedparcelable:versionedparcelable",
+   "version": "1.1.1",
+   "versions_seen": [
+    "1.1.1"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/versionedparcelable/versionedparcelable/1.1.1/versionedparcelable-1.1.1.pom",
+   "name": "VersionedParcelable",
+   "description": "Provides a stable but relatively compact binary serialization format that can be passed across processes or persisted safely.",
+   "url": "http://developer.android.com/tools/extras/support-library.html",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "http://source.android.com",
+   "osv": []
+  },
+  {
+   "id": "androidx.viewpager:viewpager",
+   "version": "1.0.0",
+   "versions_seen": [
+    "1.0.0"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/androidx/viewpager/viewpager/1.0.0/viewpager-1.0.0.pom",
+   "name": "Android Support Library View Pager",
+   "description": "The Support Library is a static library that you can add to your Android application in order to use APIs that are either not available for older platform versions or utility APIs that aren't a part of the framework APIs. Compatible on devices running API 14 or later.",
+   "url": "http://developer.android.com/tools/extras/support-library.html",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "http://source.android.com",
+   "osv": []
+  },
+  {
+   "id": "com.android.support:support-annotations",
+   "version": "25.3.0",
+   "versions_seen": [
+    "25.3.0"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/com/android/support/support-annotations/25.3.0/support-annotations-25.3.0.pom",
+   "name": "Android Support Library Annotations",
+   "description": "The Support Library is a static library that you can add to your Android application in order to use APIs that are either not available for older platform versions or utility APIs that aren't a part of the framework APIs.",
+   "url": "http://developer.android.com/tools/extras/support-library.html",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "http://source.android.com",
+   "osv": []
+  },
+  {
+   "id": "com.github.TeamNewPipe:NewPipeExtractor",
+   "version": "v0.27.1",
+   "versions_seen": [
+    "v0.27.1"
+   ],
+   "direct": true,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://jitpack.io/com/github/TeamNewPipe/NewPipeExtractor/v0.27.1/NewPipeExtractor-v0.27.1.pom",
+   "name": "NewPipe Extractor",
+   "description": "A library for extracting data from streaming websites, used in NewPipe",
+   "url": "https://github.com/TeamNewPipe/NewPipeExtractor",
+   "licenses": [
+    {
+     "name": "GNU General Public License v3.0 or later",
+     "url": "https://www.gnu.org/licenses/gpl-3.0.txt"
+    }
+   ],
+   "scm": "https://github.com/TeamNewPipe/NewPipeExtractor",
+   "osv": []
+  },
+  {
+   "id": "com.github.TeamNewPipe:nanojson",
+   "version": "e9d656ddb49a412a5a0a5d5ef20ca7ef09549996",
+   "versions_seen": [
+    "e9d656ddb49a412a5a0a5d5ef20ca7ef09549996"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://jitpack.io/com/github/TeamNewPipe/nanojson/e9d656ddb49a412a5a0a5d5ef20ca7ef09549996/nanojson-e9d656ddb49a412a5a0a5d5ef20ca7ef09549996.pom",
+   "name": "nanojson",
+   "description": null,
+   "url": "scm:git:git@github.com:mmastrac/nanojson.git",
+   "licenses": [],
+   "scm": "scm:git:git@github.com:mmastrac/nanojson.git",
+   "parent": "org.sonatype.oss:oss-parent:7",
+   "license_from_parent": "org.sonatype.oss:oss-parent:7",
+   "osv": []
+  },
+  {
+   "id": "com.google.android.datatransport:transport-api",
+   "version": "3.0.0",
+   "versions_seen": [
+    "3.0.0"
+   ],
+   "direct": false,
+   "variants": [
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/com/google/android/datatransport/transport-api/3.0.0/transport-api-3.0.0.pom",
+   "name": "transport-api",
+   "description": null,
+   "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": null,
+   "osv": []
+  },
+  {
+   "id": "com.google.android.datatransport:transport-backend-cct",
+   "version": "3.1.3",
+   "versions_seen": [
+    "3.1.3"
+   ],
+   "direct": false,
+   "variants": [
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/com/google/android/datatransport/transport-backend-cct/3.1.3/transport-backend-cct-3.1.3.pom",
+   "name": "transport-backend-cct",
+   "description": null,
+   "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": null,
+   "osv": []
+  },
+  {
+   "id": "com.google.android.datatransport:transport-runtime",
+   "version": "3.1.3",
+   "versions_seen": [
+    "3.1.3"
+   ],
+   "direct": false,
+   "variants": [
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/com/google/android/datatransport/transport-runtime/3.1.3/transport-runtime-3.1.3.pom",
+   "name": "transport-runtime",
+   "description": null,
+   "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": null,
+   "osv": []
+  },
+  {
+   "id": "com.google.android.gms:play-services-base",
+   "version": "18.0.1",
+   "versions_seen": [
+    "18.0.1"
+   ],
+   "direct": false,
+   "variants": [
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/com/google/android/gms/play-services-base/18.0.1/play-services-base-18.0.1.pom",
+   "name": "play-services-base",
+   "description": null,
+   "url": "https://developer.android.com/studio/terms.html",
+   "licenses": [
+    {
+     "name": "Android Software Development Kit License",
+     "url": "https://developer.android.com/studio/terms.html"
+    }
+   ],
+   "scm": null,
+   "osv": []
+  },
+  {
+   "id": "com.google.android.gms:play-services-basement",
+   "version": "18.0.0",
+   "versions_seen": [
+    "18.0.0"
+   ],
+   "direct": false,
+   "variants": [
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/com/google/android/gms/play-services-basement/18.0.0/play-services-basement-18.0.0.pom",
+   "name": "play-services-basement",
+   "description": null,
+   "url": "https://developer.android.com/studio/terms.html",
+   "licenses": [
+    {
+     "name": "Android Software Development Kit License",
+     "url": "https://developer.android.com/studio/terms.html"
+    }
+   ],
+   "scm": null,
+   "osv": [
+    "GHSA-cm6r-892j-jv2g"
+   ]
+  },
+  {
+   "id": "com.google.android.gms:play-services-cast",
+   "version": "21.3.0",
+   "versions_seen": [
+    "21.3.0"
+   ],
+   "direct": false,
+   "variants": [
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/com/google/android/gms/play-services-cast/21.3.0/play-services-cast-21.3.0.pom",
+   "name": "play-services-cast",
+   "description": null,
+   "url": "https://developer.android.com/studio/terms.html",
+   "licenses": [
+    {
+     "name": "Android Software Development Kit License",
+     "url": "https://developer.android.com/studio/terms.html"
+    }
+   ],
+   "scm": null,
+   "osv": []
+  },
+  {
+   "id": "com.google.android.gms:play-services-cast-framework",
+   "version": "21.3.0",
+   "versions_seen": [
+    "21.3.0"
+   ],
+   "direct": false,
+   "variants": [
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/com/google/android/gms/play-services-cast-framework/21.3.0/play-services-cast-framework-21.3.0.pom",
+   "name": "play-services-cast-framework",
+   "description": null,
+   "url": "https://developer.android.com/studio/terms.html",
+   "licenses": [
+    {
+     "name": "Android Software Development Kit License",
+     "url": "https://developer.android.com/studio/terms.html"
+    }
+   ],
+   "scm": null,
+   "osv": []
+  },
+  {
+   "id": "com.google.android.gms:play-services-flags",
+   "version": "18.0.1",
+   "versions_seen": [
+    "18.0.1"
+   ],
+   "direct": false,
+   "variants": [
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/com/google/android/gms/play-services-flags/18.0.1/play-services-flags-18.0.1.pom",
+   "name": "play-services-flags",
+   "description": null,
+   "url": "https://developer.android.com/studio/terms.html",
+   "licenses": [
+    {
+     "name": "Android Software Development Kit License",
+     "url": "https://developer.android.com/studio/terms.html"
+    }
+   ],
+   "scm": null,
+   "osv": []
+  },
+  {
+   "id": "com.google.android.gms:play-services-tasks",
+   "version": "18.0.1",
+   "versions_seen": [
+    "18.0.1"
+   ],
+   "direct": false,
+   "variants": [
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/com/google/android/gms/play-services-tasks/18.0.1/play-services-tasks-18.0.1.pom",
+   "name": "play-services-tasks",
+   "description": null,
+   "url": "https://developer.android.com/studio/terms.html",
+   "licenses": [
+    {
+     "name": "Android Software Development Kit License",
+     "url": "https://developer.android.com/studio/terms.html"
+    }
+   ],
+   "scm": null,
+   "osv": []
+  },
+  {
+   "id": "com.google.code.findbugs:jsr305",
+   "version": "3.0.2",
+   "versions_seen": [
+    "3.0.2"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.pom",
+   "name": "FindBugs-jsr305",
+   "description": "JSR305 Annotations for Findbugs",
+   "url": "http://findbugs.sourceforge.net/",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://code.google.com/p/jsr-305/",
+   "osv": []
+  },
+  {
+   "id": "com.google.firebase:firebase-encoders",
+   "version": "17.0.0",
+   "versions_seen": [
+    "17.0.0"
+   ],
+   "direct": false,
+   "variants": [
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/com/google/firebase/firebase-encoders/17.0.0/firebase-encoders-17.0.0.pom",
+   "name": "firebase-encoders",
+   "description": null,
+   "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": null,
+   "osv": []
+  },
+  {
+   "id": "com.google.firebase:firebase-encoders-json",
+   "version": "18.0.0",
+   "versions_seen": [
+    "18.0.0"
+   ],
+   "direct": false,
+   "variants": [
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/com/google/firebase/firebase-encoders-json/18.0.0/firebase-encoders-json-18.0.0.pom",
+   "name": "firebase-encoders-json",
+   "description": null,
+   "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": null,
+   "osv": []
+  },
+  {
+   "id": "com.google.firebase:firebase-encoders-proto",
+   "version": "16.0.0",
+   "versions_seen": [
+    "16.0.0"
+   ],
+   "direct": false,
+   "variants": [
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://dl.google.com/dl/android/maven2/com/google/firebase/firebase-encoders-proto/16.0.0/firebase-encoders-proto-16.0.0.pom",
+   "name": "firebase-encoders-proto",
+   "description": null,
+   "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": null,
+   "osv": []
+  },
+  {
+   "id": "com.google.guava:failureaccess",
+   "version": "1.0.1",
+   "versions_seen": [
+    "1.0.1"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://repo.maven.apache.org/maven2/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.pom",
+   "name": "Guava InternalFutureFailureAccess and InternalFutures",
+   "description": "Contains com.google.common.util.concurrent.internal.InternalFutureFailureAccess and InternalFutures. Most users will never need to use this artifact. Its classes is conceptually a part of Guava, but they're in this separate artifact so that Android libraries can use them without pulling in all of Guava (just as they can use ListenableFuture by depending on the listenablefuture artifact).",
+   "url": null,
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": null,
+   "parent": "com.google.guava:guava-parent:26.0-android",
+   "license_from_parent": "com.google.guava:guava-parent:26.0-android",
+   "osv": []
+  },
+  {
+   "id": "com.google.guava:guava",
+   "version": "32.1.3-android",
+   "versions_seen": [
+    "32.1.3-android"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://repo.maven.apache.org/maven2/com/google/guava/guava/32.1.3-android/guava-32.1.3-android.pom",
+   "name": "Guava: Google Core Libraries for Java",
+   "description": "Guava is a suite of core and expanded libraries that include utility classes, Google's collections, I/O classes, and much more.",
+   "url": "https://github.com/google/guava",
+   "licenses": [
+    {
+     "name": "Apache License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": null,
+   "parent": "com.google.guava:guava-parent:32.1.3-android",
+   "license_from_parent": "com.google.guava:guava-parent:32.1.3-android",
+   "osv": [
+    "GHSA-xxph-c9ww-hj94"
+   ]
+  },
+  {
+   "id": "com.google.guava:listenablefuture",
+   "version": "9999.0-empty-to-avoid-conflict-with-guava",
+   "versions_seen": [
+    "9999.0-empty-to-avoid-conflict-with-guava"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://repo.maven.apache.org/maven2/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.pom",
+   "name": "Guava ListenableFuture only",
+   "description": "An empty artifact that Guava depends on to signal that it is providing ListenableFuture -- but is also available in a second \"version\" that contains com.google.common.util.concurrent.ListenableFuture class, without any other Guava classes. The idea is: - If users want only ListenableFuture, they depend on listenablefuture-1.0. - If users want all of Guava, they depend on guava, which, as of Guava 27.0, depends on listenablefuture-9999.0-empty-to-avoid-conflict-with-guava. The 9999.0-... version number is enough for some build systems (notably, Gradle) to select that empty artifact over the \"real\" listenablefuture-1.0 -- avoiding a conflict with the copy of ListenableFuture in guava itself. If users are using an older version of Guava or a build system other than Gradle, they may see class conflicts. If so, they can solve them by manually excluding the listenablefuture artifact or manually forcing their build systems to use 9999.0-....",
+   "url": null,
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": null,
+   "parent": "com.google.guava:guava-parent:26.0-android",
+   "license_from_parent": "com.google.guava:guava-parent:26.0-android",
+   "osv": []
+  },
+  {
+   "id": "com.google.protobuf:protobuf-javalite",
+   "version": "4.36.2",
+   "versions_seen": [
+    "4.36.2"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://repo.maven.apache.org/maven2/com/google/protobuf/protobuf-javalite/4.36.2/protobuf-javalite-4.36.2.pom",
+   "name": "Protocol Buffers [Lite]",
+   "description": "Lite version of Protocol Buffers library. This version is targeted for mobile client use rather than server side use. It is optimized for code size, but does not guarantee API/ABI stability.",
+   "url": null,
+   "licenses": [
+    {
+     "name": "BSD-3-Clause",
+     "url": "https://opensource.org/licenses/BSD-3-Clause"
+    }
+   ],
+   "scm": null,
+   "parent": "com.google.protobuf:protobuf-parent:4.36.2",
+   "license_from_parent": "com.google.protobuf:protobuf-parent:4.36.2",
+   "osv": []
+  },
+  {
+   "id": "com.squareup.okhttp3:okhttp",
+   "version": "4.12.0",
+   "versions_seen": [
+    "4.12.0"
+   ],
+   "direct": true,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://repo.maven.apache.org/maven2/com/squareup/okhttp3/okhttp/4.12.0/okhttp-4.12.0.pom",
+   "name": "okhttp",
+   "description": "Square\u2019s meticulous HTTP client for Java and Kotlin.",
+   "url": "https://square.github.io/okhttp/",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://github.com/square/okhttp",
+   "osv": []
+  },
+  {
+   "id": "com.squareup.okio:okio",
+   "version": "3.6.0",
+   "versions_seen": [
+    "3.6.0"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://repo.maven.apache.org/maven2/com/squareup/okio/okio/3.6.0/okio-3.6.0.pom",
+   "name": "okio",
+   "description": "A modern I/O library for Android, Java, and Kotlin Multiplatform.",
+   "url": "https://github.com/square/okio/",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://github.com/square/okio/",
+   "osv": []
+  },
+  {
+   "id": "com.squareup.okio:okio-jvm",
+   "version": "3.6.0",
+   "versions_seen": [
+    "3.6.0"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://repo.maven.apache.org/maven2/com/squareup/okio/okio-jvm/3.6.0/okio-jvm-3.6.0.pom",
+   "name": "okio",
+   "description": "A modern I/O library for Android, Java, and Kotlin Multiplatform.",
+   "url": "https://github.com/square/okio/",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://github.com/square/okio/",
+   "osv": []
+  },
+  {
+   "id": "javax.inject:javax.inject",
+   "version": "1",
+   "versions_seen": [
+    "1"
+   ],
+   "direct": false,
+   "variants": [
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://repo.maven.apache.org/maven2/javax/inject/javax.inject/1/javax.inject-1.pom",
+   "name": "javax.inject",
+   "description": "The javax.inject API",
+   "url": "http://code.google.com/p/atinject/",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "http://code.google.com/p/atinject/source/checkout",
+   "osv": []
+  },
+  {
+   "id": "net.qiujuer.lame:lame",
+   "version": "1.0.0",
+   "versions_seen": [
+    "1.0.0"
+   ],
+   "direct": true,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://repo.maven.apache.org/maven2/net/qiujuer/lame/lame/1.0.0/lame-1.0.0.pom",
+   "name": "Lame",
+   "description": "Lame mp3 converter with android.",
+   "url": "https://github.com/qiujuer/LameAndroid",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://github.com/qiujuer/LameAndroid",
+   "osv": []
+  },
+  {
+   "id": "org.jetbrains.kotlin:kotlin-stdlib",
+   "version": "1.9.10",
+   "versions_seen": [
+    "1.9.10"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/1.9.10/kotlin-stdlib-1.9.10.pom",
+   "name": "Kotlin Stdlib",
+   "description": "Kotlin Standard Library for JVM",
+   "url": "https://kotlinlang.org/",
+   "licenses": [
+    {
+     "name": "The Apache License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://github.com/JetBrains/kotlin",
+   "osv": []
+  },
+  {
+   "id": "org.jetbrains.kotlin:kotlin-stdlib-common",
+   "version": "1.9.10",
+   "versions_seen": [
+    "1.9.10"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-common/1.9.10/kotlin-stdlib-common-1.9.10.pom",
+   "name": "Kotlin Stdlib Common",
+   "description": "Kotlin Common Standard Library",
+   "url": "https://kotlinlang.org/",
+   "licenses": [
+    {
+     "name": "The Apache License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://github.com/JetBrains/kotlin",
+   "osv": []
+  },
+  {
+   "id": "org.jetbrains.kotlin:kotlin-stdlib-jdk7",
+   "version": "1.9.10",
+   "versions_seen": [
+    "1.9.10"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-jdk7/1.9.10/kotlin-stdlib-jdk7-1.9.10.pom",
+   "name": "Kotlin Stdlib Jdk7",
+   "description": "Kotlin Standard Library JDK 7 extension",
+   "url": "https://kotlinlang.org/",
+   "licenses": [
+    {
+     "name": "The Apache License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://github.com/JetBrains/kotlin",
+   "osv": []
+  },
+  {
+   "id": "org.jetbrains.kotlin:kotlin-stdlib-jdk8",
+   "version": "1.9.10",
+   "versions_seen": [
+    "1.9.10"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-jdk8/1.9.10/kotlin-stdlib-jdk8-1.9.10.pom",
+   "name": "Kotlin Stdlib Jdk8",
+   "description": "Kotlin Standard Library JDK 8 extension",
+   "url": "https://kotlinlang.org/",
+   "licenses": [
+    {
+     "name": "The Apache License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://github.com/JetBrains/kotlin",
+   "osv": []
+  },
+  {
+   "id": "org.jetbrains.kotlinx:kotlinx-coroutines-android",
+   "version": "1.6.1",
+   "versions_seen": [
+    "1.6.1"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-android/1.6.1/kotlinx-coroutines-android-1.6.1.pom",
+   "name": "kotlinx-coroutines-android",
+   "description": "Coroutines support libraries for Kotlin",
+   "url": "https://github.com/Kotlin/kotlinx.coroutines",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://github.com/Kotlin/kotlinx.coroutines",
+   "osv": []
+  },
+  {
+   "id": "org.jetbrains.kotlinx:kotlinx-coroutines-bom",
+   "version": "1.6.1",
+   "versions_seen": [
+    "1.6.1"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-bom/1.6.1/kotlinx-coroutines-bom-1.6.1.pom",
+   "name": "kotlinx-coroutines-bom",
+   "description": "Coroutines support libraries for Kotlin",
+   "url": "https://github.com/Kotlin/kotlinx.coroutines",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://github.com/Kotlin/kotlinx.coroutines",
+   "osv": []
+  },
+  {
+   "id": "org.jetbrains.kotlinx:kotlinx-coroutines-core",
+   "version": "1.6.1",
+   "versions_seen": [
+    "1.6.1"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core/1.6.1/kotlinx-coroutines-core-1.6.1.pom",
+   "name": "kotlinx-coroutines-core",
+   "description": "Coroutines support libraries for Kotlin",
+   "url": "https://github.com/Kotlin/kotlinx.coroutines",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://github.com/Kotlin/kotlinx.coroutines",
+   "osv": []
+  },
+  {
+   "id": "org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm",
+   "version": "1.6.1",
+   "versions_seen": [
+    "1.6.1"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.6.1/kotlinx-coroutines-core-jvm-1.6.1.pom",
+   "name": "kotlinx-coroutines-core",
+   "description": "Coroutines support libraries for Kotlin",
+   "url": "https://github.com/Kotlin/kotlinx.coroutines",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://github.com/Kotlin/kotlinx.coroutines",
+   "osv": []
+  },
+  {
+   "id": "org.jetbrains:annotations",
+   "version": "13.0",
+   "versions_seen": [
+    "13.0"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseCompileClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://repo.maven.apache.org/maven2/org/jetbrains/annotations/13.0/annotations-13.0.pom",
+   "name": "IntelliJ IDEA Annotations",
+   "description": "A set of annotations used for code inspection support and code documentation.",
+   "url": "http://www.jetbrains.org",
+   "licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "scm": "https://github.com/JetBrains/intellij-community",
+   "osv": []
+  },
+  {
+   "id": "org.jsoup:jsoup",
+   "version": "1.24.1",
+   "versions_seen": [
+    "1.24.1"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://repo.maven.apache.org/maven2/org/jsoup/jsoup/1.24.1/jsoup-1.24.1.pom",
+   "name": "jsoup Java HTML Parser",
+   "description": "jsoup is a Java library that simplifies working with real-world HTML and XML. It offers an easy-to-use API for URL fetching, data parsing, extraction, and manipulation using DOM API methods, CSS, and xpath selectors. jsoup implements the WHATWG HTML5 specification, and parses HTML to the same DOM as modern browsers.",
+   "url": "https://jsoup.org/",
+   "licenses": [
+    {
+     "name": "The MIT License",
+     "url": "https://jsoup.org/license"
+    }
+   ],
+   "scm": "https://github.com/jhy/jsoup",
+   "osv": []
+  },
+  {
+   "id": "org.mozilla:rhino",
+   "version": "1.8.1",
+   "versions_seen": [
+    "1.8.1"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://repo.maven.apache.org/maven2/org/mozilla/rhino/1.8.1/rhino-1.8.1.pom",
+   "name": "rhino",
+   "description": "Rhino JavaScript runtime jar, excludes XML, tools, and ScriptEngine wrapper",
+   "url": "https://mozilla.github.io/rhino/",
+   "licenses": [
+    {
+     "name": "Mozilla Public License, Version 2.0",
+     "url": "http://www.mozilla.org/MPL/2.0/index.txt"
+    }
+   ],
+   "scm": "git@github.com:mozilla/rhino.git",
+   "osv": []
+  },
+  {
+   "id": "org.mozilla:rhino-engine",
+   "version": "1.8.1",
+   "versions_seen": [
+    "1.8.1"
+   ],
+   "direct": false,
+   "variants": [
+    "fdroidReleaseRuntimeClasspath",
+    "fullReleaseRuntimeClasspath"
+   ],
+   "pom": "https://repo.maven.apache.org/maven2/org/mozilla/rhino-engine/1.8.1/rhino-engine-1.8.1.pom",
+   "name": "rhino-engine",
+   "description": "Rhino ScriptEngine implementation",
+   "url": "https://mozilla.github.io/rhino/",
+   "licenses": [
+    {
+     "name": "Mozilla Public License, Version 2.0",
+     "url": "http://www.mozilla.org/MPL/2.0/index.txt"
+    }
+   ],
+   "scm": "git@github.com:mozilla/rhino.git",
+   "osv": []
+  }
+ ],
+ "vulns": {
+  "GHSA-cm6r-892j-jv2g": {
+   "summary": "Google Play Services SDK leads to apps having incorrectly set mutability flag",
+   "aliases": [
+    "CVE-2022-2390"
+   ],
+   "severity": "CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:C/C:H/I:L/A:N",
+   "database_specific": "MODERATE",
+   "fixed": [
+    "18.0.2"
+   ]
+  },
+  "GHSA-xxph-c9ww-hj94": {
+   "summary": "Google Guava: CompactHashMap/CompactHashSet/MapMakerInternalMap deserialization triggers uncontrolled memory allocation",
+   "aliases": [
+    "CVE-2026-102554"
+   ],
+   "severity": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+   "database_specific": "HIGH",
+   "fixed": [
+    "33.7.2-android"
+   ]
+  }
+ },
+ "direct_by_variant": {
+  "fdroidReleaseRuntimeClasspath": {
+   "com.github.TeamNewPipe:NewPipeExtractor": "v0.27.1",
+   "com.squareup.okhttp3:okhttp": "4.12.0",
+   "androidx.media3:media3-exoplayer": "1.3.1",
+   "androidx.media3:media3-exoplayer-hls": "1.3.1",
+   "androidx.media3:media3-ui": "1.3.1",
+   "androidx.media3:media3-session": "1.3.1",
+   "androidx.media:media": "1.7.0",
+   "net.qiujuer.lame:lame": "1.0.0",
+   "androidx.appcompat:appcompat": "1.6.1"
+  },
+  "fullReleaseCompileClasspath": {
+   "androidx.media3:media3-cast": "1.3.1",
+   "androidx.mediarouter:mediarouter": "1.7.0",
+   "com.github.TeamNewPipe:NewPipeExtractor": "v0.27.1",
+   "com.squareup.okhttp3:okhttp": "4.12.0",
+   "androidx.media3:media3-exoplayer": "1.3.1",
+   "androidx.media3:media3-exoplayer-hls": "1.3.1",
+   "androidx.media3:media3-ui": "1.3.1",
+   "androidx.media3:media3-session": "1.3.1",
+   "androidx.media:media": "1.7.0",
+   "net.qiujuer.lame:lame": "1.0.0",
+   "androidx.appcompat:appcompat": "1.6.1"
+  },
+  "fullReleaseRuntimeClasspath": {
+   "androidx.media3:media3-cast": "1.3.1",
+   "androidx.mediarouter:mediarouter": "1.7.0",
+   "com.github.TeamNewPipe:NewPipeExtractor": "v0.27.1",
+   "com.squareup.okhttp3:okhttp": "4.12.0",
+   "androidx.media3:media3-exoplayer": "1.3.1",
+   "androidx.media3:media3-exoplayer-hls": "1.3.1",
+   "androidx.media3:media3-ui": "1.3.1",
+   "androidx.media3:media3-session": "1.3.1",
+   "androidx.media:media": "1.7.0",
+   "net.qiujuer.lame:lame": "1.0.0",
+   "androidx.appcompat:appcompat": "1.6.1"
+  }
+ }
+}
