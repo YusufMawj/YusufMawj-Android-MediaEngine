@@ -14,4 +14,4 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "YusufMawj-Android-MediaEngine"
-include(":core", ":extractors", ":player", ":background", ":integration", ":sample")
+include(":core", ":extractors", ":network", ":player", ":background", ":integration", ":sample")
