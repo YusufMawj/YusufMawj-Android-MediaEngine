@@ -1,0 +1,27 @@
+name: Apply bundle
+on:
+  push:
+    branches: [main]
+    paths: ['bundle.b64']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack bundle
+        run: |
+          base64 -d bundle.b64 > /tmp/b.tgz
+          tar xzf /tmp/b.tgz --exclude='./.github' -C .
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Apply bundle" || echo "no changes"
+          git push || true
+      - name: Start CI
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run ci.yml --ref main
