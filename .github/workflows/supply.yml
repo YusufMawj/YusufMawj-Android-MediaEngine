@@ -35,7 +35,7 @@ jobs:
           set +e
           python3 tools/policy/check.py /tmp/yraw /tmp/yout policy/exceptions.txt | tee /tmp/yreport.txt
           rc=${PIPESTATUS[0]}
-          echo "::notice title=SUPPLY::rc=$rc $(grep -c . /tmp/yreport.txt) lines; $(head -3 /tmp/yreport.txt | tr '\n' ' ')"
+          echo "::notice title=SUPPLY::rc=$rc $(grep -v '^$' /tmp/yreport.txt | tr '\n' ' ' | head -c 900)"
           cat /tmp/yout/report.md >> "$GITHUB_STEP_SUMMARY"
           exit $rc
       - uses: actions/upload-artifact@v4
