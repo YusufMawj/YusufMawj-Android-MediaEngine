@@ -54,3 +54,6 @@ minSdk 26 (Android 8.0), compileSdk 34, Java 17, Media3 1.3.1.
 ## License
 
 Apache License 2.0 for the code in this repository. Dependencies keep their own licenses (Media3: Apache-2.0, kotlinx.coroutines: Apache-2.0). NewPipeExtractor is GPLv3 and is **not** used or copied here.
+
+## Ecosystem audit (Phase 1)
+See [docs/ecosystem-audit](docs/ecosystem-audit/): THIRD_PARTY_DEPENDENCIES, DEPENDENCY_LICENSE_AUDIT, TRANSITIVE_DEPENDENCIES, SECURITY_AUDIT, REPLACEMENT_ROADMAP, PHASE2_PLAN.
