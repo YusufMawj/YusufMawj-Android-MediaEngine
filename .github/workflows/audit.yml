@@ -1,0 +1,51 @@
+name: Audit
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: 'YusufMawj-Android tag or branch to audit (read-only)'
+        default: 'v0.22.0'
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: 8.7
+      - name: Clone the app read-only
+        run: |
+          git clone --depth 1 --branch "${{ inputs.ref }}" https://github.com/YusufMawj/YusufMawj-Android app-src
+          git -C app-src log -1 --format='%H %cI %s' > /tmp/app-commit.txt
+          cat /tmp/app-commit.txt
+      - name: Gradle dependency trees
+        working-directory: app-src
+        run: |
+          rm -rf ../audit/raw; mkdir -p ../audit/raw
+          cp /tmp/app-commit.txt ../audit/raw/app-commit.txt
+          for v in fullReleaseRuntimeClasspath fdroidReleaseRuntimeClasspath fullReleaseCompileClasspath; do
+            gradle :app:dependencies --configuration $v --no-daemon -q > ../audit/raw/deps-$v.txt 2>&1 || true
+          done
+          gradle :app:dependencies --no-daemon -q > ../audit/raw/all-configurations.txt 2>&1 || true
+          gradle buildEnvironment --no-daemon -q > ../audit/raw/build-environment.txt 2>&1 || true
+          gradle --version > ../audit/raw/gradle-version.txt 2>&1 || true
+      - name: Build release APKs (unsigned, for inspection only)
+        working-directory: app-src
+        run: gradle :app:assembleFullRelease :app:assembleFdroidRelease --no-daemon -q 2>&1 | tail -30 || true
+      - name: Licenses, vulnerabilities, APK contents
+        run: python3 tools/audit/audit.py audit/raw
+      - name: Commit raw results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add audit
+          git commit -m "Audit raw data for ${{ inputs.ref }}" || echo "no change"
+          git pull --rebase -q || true
+          git push
