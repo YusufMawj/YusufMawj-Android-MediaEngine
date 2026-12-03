@@ -36,6 +36,11 @@ jobs:
               t+=int(r.get('tests',0)); f+=int(r.get('failures',0)); e+=int(r.get('errors',0)); s+=int(r.get('skipped',0))
           print(f"TESTS total={t} failed={f} errors={e} skipped={s}")
           open('test-summary.txt','w').write(f"total={t} failed={f} errors={e} skipped={s}\n")
+          rows=[]
+          for p in sorted(glob.glob('**/build/test-results/**/*.xml', recursive=True)):
+              r=ET.parse(p).getroot()
+              rows.append(f"{r.get('name').split('.')[-1]}:{r.get('tests')}/{r.get('failures')}f")
+          print("::notice title=TESTSUMMARY::"+f"total={t} failed={f} errors={e} skipped={s} || "+" ; ".join(rows))
           PY
       - uses: actions/upload-artifact@v4
         if: always()
