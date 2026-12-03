@@ -1,0 +1,30 @@
+name: GuavaCheck
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: 'YusufMawj-Android branch (read-only)'
+        default: 'security/guava-33.7.2'
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: 8.7
+      - name: Resolve Guava on the branch (read-only, no commit)
+        run: |
+          git clone --depth 1 --branch "${{ inputs.ref }}" https://github.com/YusufMawj/YusufMawj-Android app-src
+          cd app-src
+          for v in fullReleaseRuntimeClasspath fdroidReleaseRuntimeClasspath; do
+            gradle :app:dependencies --configuration $v --no-daemon -q > /tmp/d-$v.txt 2>&1 || true
+            r=$(grep -E "guava:guava" /tmp/d-$v.txt | sort -u | tr '\n' ';' | tr -d '|+\\- ')
+            echo "::notice title=GUAVA-$v::$r"
+          done
